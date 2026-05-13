@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Alumnos | API REST</title>
+    <!-- Enlazamos el CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Registro de Alumnos</h1>
+        
+        <div class="card">
+            <form id="formAlumno">
+                <div class="input-group">
+                    <input type="text" id="nombre" placeholder="Nombre del alumno" required>
+                    <button type="submit">Guardar</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Lista de Alumnos</h2>
+            <ul id="listaAlumnos"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
